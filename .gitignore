@@ -1,0 +1,7 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.class
+.env
+.pytest_cache/
+work/
