@@ -1,0 +1,9 @@
+name: egfr_l858r
+gene: EGFR
+variant: p.Leu858Arg
+aliases: [L858R, p.L858R]
+disease: Non-small cell lung cancer
+pdb_id: 2ITV
+chain: A
+ligand_code:
+box_padding: 5.0

@@ -1,0 +1,10 @@
+# Non-oncology target, so the pipeline is not only about cancer.
+name: sars2_mpro
+gene: SARS-CoV-2 3CLpro
+variant: wildtype
+aliases: [Mpro, main protease]
+disease: COVID-19
+pdb_id: 6LU7
+chain: A
+ligand_code:
+box_padding: 5.0

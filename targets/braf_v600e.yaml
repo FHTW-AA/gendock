@@ -1,0 +1,13 @@
+# One file per target. The trigger matches on gene + variant, everything
+# else describes how to build the docking run.
+name: braf_v600e
+gene: BRAF
+variant: p.Val600Glu
+aliases: [V600E, p.V600E]
+disease: Melanoma
+pdb_id: 3OG7
+chain: A
+# Residue name of the co-crystallised ligand. Leave it out and we take the
+# largest non-water HETATM residue, which is almost always the right one.
+ligand_code:
+box_padding: 5.0
