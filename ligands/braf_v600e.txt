@@ -1,0 +1,20 @@
+# Compound names, one per line. SMILES are fetched from PubChem and cached
+# in work/smiles_cache.json, so we do not keep a copy of anyone's database.
+# Known RAF inhibitors, we expect these near the top of the ranking.
+vemurafenib
+dabrafenib
+encorafenib
+sorafenib
+regorafenib
+# Decoys. Real drugs, nothing to do with RAF. If these outrank the
+# inhibitors, the docking setup is wrong.
+aspirin
+caffeine
+ibuprofen
+paracetamol
+metformin
+atorvastatin
+omeprazole
+loratadine
+sildenafil
+warfarin

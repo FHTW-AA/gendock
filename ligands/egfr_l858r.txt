@@ -1,0 +1,15 @@
+erlotinib
+gefitinib
+afatinib
+osimertinib
+lapatinib
+aspirin
+caffeine
+ibuprofen
+paracetamol
+metformin
+atorvastatin
+omeprazole
+loratadine
+sildenafil
+warfarin
