@@ -1,0 +1,49 @@
+services:
+
+  # Message broker. The hospital system publishes here, we subscribe.
+  mosquitto:
+    image: eclipse-mosquitto:2
+    ports:
+      - "1883:1883"
+    volumes:
+      - ./deploy/mosquitto.conf:/mosquitto/config/mosquitto.conf:ro
+
+  # Our stand-in for the hospital EMR. HAPI FHIR is the reference
+  # implementation of the FHIR R4 specification, so an Observation that is
+  # accepted here would be accepted by any conformant server.
+  emr:
+    image: hapiproject/hapi:v7.4.0
+    ports:
+      - "8080:8080"
+    environment:
+      hapi.fhir.fhir_version: R4
+      hapi.fhir.allow_external_references: "true"
+    volumes:
+      # The image is distroless (Java only, no curl), so the health check is
+      # a small compiled Java class. Source: deploy/healthcheck/HealthCheck.java
+      - ./deploy/healthcheck:/healthcheck:ro
+    healthcheck:
+      test: ["CMD", "java", "-cp", "/healthcheck", "HealthCheck", "http://localhost:8080/fhir/metadata"]
+      interval: 15s
+      timeout: 5s
+      retries: 20
+
+  # Trigger plus pipeline. One container, because they are one process.
+  gendock:
+    build: .
+    env_file: .env
+    depends_on:
+      mosquitto:
+        condition: service_started
+      emr:
+        condition: service_healthy
+    volumes:
+      - ./work:/app/work
+
+  # Not started by default. Run it by hand to send an event.
+  his:
+    build: .
+    env_file: .env
+    depends_on:
+      - mosquitto
+    command: python -m services.his_simulator.simulator --once
