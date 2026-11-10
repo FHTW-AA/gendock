@@ -1,0 +1,118 @@
+<mxfile host="app.diagrams.net" type="device">
+  <diagram name="GEN-DOCK sequence" id="seq">
+    <mxGraphModel dx="900" dy="700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="826" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <mxCell id="title" value="One complete run, from the variant event to the stored result" style="text;html=1;align=left;verticalAlign=middle;fontSize=18;fontStyle=1;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="40" y="20" width="700" height="30" as="geometry" />
+        </mxCell>
+
+        <mxCell id="p1" value="HIS simulator" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="70" width="140" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="p2" value="MQTT broker" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="240" y="70" width="140" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="p3" value="Trigger service" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="440" y="70" width="140" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="p4" value="Pipeline" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="640" y="70" width="140" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="p5" value="EMR (FHIR server)" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="840" y="70" width="150" height="40" as="geometry" />
+        </mxCell>
+
+        <mxCell id="l1" style="endArrow=none;dashed=1;html=1;strokeColor=#999999;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="110" y="110" as="sourcePoint" />
+            <mxPoint x="110" y="700" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l2" style="endArrow=none;dashed=1;html=1;strokeColor=#999999;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="310" y="110" as="sourcePoint" />
+            <mxPoint x="310" y="700" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l3" style="endArrow=none;dashed=1;html=1;strokeColor=#999999;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="510" y="110" as="sourcePoint" />
+            <mxPoint x="510" y="700" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l4" style="endArrow=none;dashed=1;html=1;strokeColor=#999999;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="710" y="110" as="sourcePoint" />
+            <mxPoint x="710" y="700" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l5" style="endArrow=none;dashed=1;html=1;strokeColor=#999999;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="915" y="110" as="sourcePoint" />
+            <mxPoint x="915" y="700" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="m1" value="1. publish variant event" style="endArrow=classic;html=1;fontFamily=Arial;fontSize=11;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="110" y="150" as="sourcePoint" />
+            <mxPoint x="310" y="150" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m2" value="2. deliver to subscriber" style="endArrow=classic;html=1;fontFamily=Arial;fontSize=11;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="310" y="190" as="sourcePoint" />
+            <mxPoint x="510" y="190" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="a1" value="3. validate message and look the&#10;gene and variant up in the targets" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=11;fillColor=#F5F5F5;strokeColor=#999999;" vertex="1" parent="1">
+          <mxGeometry x="520" y="215" width="230" height="50" as="geometry" />
+        </mxCell>
+
+        <mxCell id="m3" value="4. start a run (only on a match)" style="endArrow=classic;html=1;fontFamily=Arial;fontSize=11;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="510" y="300" as="sourcePoint" />
+            <mxPoint x="710" y="300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="a2" value="5. download the PDB entry, clean it,&#10;write PDBQT, compute the docking box" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=11;fillColor=#F5F5F5;strokeColor=#999999;" vertex="1" parent="1">
+          <mxGeometry x="720" y="325" width="260" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="a3" value="6. prepare the molecules and run&#10;AutoDock Vina for each of them" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=11;fillColor=#F5F5F5;strokeColor=#999999;" vertex="1" parent="1">
+          <mxGeometry x="720" y="395" width="260" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="a4" value="7. sort by predicted binding energy&#10;and keep the best entries" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=11;fillColor=#F5F5F5;strokeColor=#999999;" vertex="1" parent="1">
+          <mxGeometry x="720" y="465" width="260" height="50" as="geometry" />
+        </mxCell>
+
+        <mxCell id="m4" value="8. POST one Observation per result" style="endArrow=classic;html=1;fontFamily=Arial;fontSize=11;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="710" y="550" as="sourcePoint" />
+            <mxPoint x="915" y="550" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m5" value="9. 201 Created" style="endArrow=open;dashed=1;html=1;fontFamily=Arial;fontSize=11;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="915" y="590" as="sourcePoint" />
+            <mxPoint x="710" y="590" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m6" value="10. run finished, written to the log" style="endArrow=open;dashed=1;html=1;fontFamily=Arial;fontSize=11;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="710" y="640" as="sourcePoint" />
+            <mxPoint x="510" y="640" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="note" value="A message that names a variant we do not support, or a message that does not parse, stops at step 3 and no run is started." style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontFamily=Arial;fontColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="40" y="710" width="880" height="24" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
