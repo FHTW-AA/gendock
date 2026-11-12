@@ -1,0 +1,242 @@
+<svg class="rich-terminal" viewBox="0 0 1482 1196.8" xmlns="http://www.w3.org/2000/svg">
+    <!-- Generated with Rich https://www.textualize.io -->
+    <style>
+
+    @font-face {
+        font-family: "Fira Code";
+        src: local("FiraCode-Regular"),
+                url("https://cdnjs.cloudflare.com/ajax/libs/firacode/6.2.0/woff2/FiraCode-Regular.woff2") format("woff2"),
+                url("https://cdnjs.cloudflare.com/ajax/libs/firacode/6.2.0/woff/FiraCode-Regular.woff") format("woff");
+        font-style: normal;
+        font-weight: 400;
+    }
+    @font-face {
+        font-family: "Fira Code";
+        src: local("FiraCode-Bold"),
+                url("https://cdnjs.cloudflare.com/ajax/libs/firacode/6.2.0/woff2/FiraCode-Bold.woff2") format("woff2"),
+                url("https://cdnjs.cloudflare.com/ajax/libs/firacode/6.2.0/woff/FiraCode-Bold.woff") format("woff");
+        font-style: bold;
+        font-weight: 700;
+    }
+
+    .terminal-3210008105-matrix {
+        font-family: Fira Code, monospace;
+        font-size: 20px;
+        line-height: 24.4px;
+        font-variant-east-asian: full-width;
+    }
+
+    .terminal-3210008105-title {
+        font-size: 18px;
+        font-weight: bold;
+        font-family: arial;
+    }
+
+    .terminal-3210008105-r1 { fill: #c5c8c6 }
+    </style>
+
+    <defs>
+    <clipPath id="terminal-3210008105-clip-terminal">
+      <rect x="0" y="0" width="1463.0" height="1145.8" />
+    </clipPath>
+    <clipPath id="terminal-3210008105-line-0">
+    <rect x="0" y="1.5" width="1464" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-3210008105-line-1">
+    <rect x="0" y="25.9" width="1464" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-3210008105-line-2">
+    <rect x="0" y="50.3" width="1464" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-3210008105-line-3">
+    <rect x="0" y="74.7" width="1464" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-3210008105-line-4">
+    <rect x="0" y="99.1" width="1464" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-3210008105-line-5">
+    <rect x="0" y="123.5" width="1464" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-3210008105-line-6">
+    <rect x="0" y="147.9" width="1464" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-3210008105-line-7">
+    <rect x="0" y="172.3" width="1464" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-3210008105-line-8">
+    <rect x="0" y="196.7" width="1464" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-3210008105-line-9">
+    <rect x="0" y="221.1" width="1464" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-3210008105-line-10">
+    <rect x="0" y="245.5" width="1464" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-3210008105-line-11">
+    <rect x="0" y="269.9" width="1464" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-3210008105-line-12">
+    <rect x="0" y="294.3" width="1464" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-3210008105-line-13">
+    <rect x="0" y="318.7" width="1464" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-3210008105-line-14">
+    <rect x="0" y="343.1" width="1464" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-3210008105-line-15">
+    <rect x="0" y="367.5" width="1464" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-3210008105-line-16">
+    <rect x="0" y="391.9" width="1464" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-3210008105-line-17">
+    <rect x="0" y="416.3" width="1464" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-3210008105-line-18">
+    <rect x="0" y="440.7" width="1464" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-3210008105-line-19">
+    <rect x="0" y="465.1" width="1464" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-3210008105-line-20">
+    <rect x="0" y="489.5" width="1464" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-3210008105-line-21">
+    <rect x="0" y="513.9" width="1464" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-3210008105-line-22">
+    <rect x="0" y="538.3" width="1464" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-3210008105-line-23">
+    <rect x="0" y="562.7" width="1464" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-3210008105-line-24">
+    <rect x="0" y="587.1" width="1464" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-3210008105-line-25">
+    <rect x="0" y="611.5" width="1464" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-3210008105-line-26">
+    <rect x="0" y="635.9" width="1464" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-3210008105-line-27">
+    <rect x="0" y="660.3" width="1464" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-3210008105-line-28">
+    <rect x="0" y="684.7" width="1464" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-3210008105-line-29">
+    <rect x="0" y="709.1" width="1464" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-3210008105-line-30">
+    <rect x="0" y="733.5" width="1464" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-3210008105-line-31">
+    <rect x="0" y="757.9" width="1464" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-3210008105-line-32">
+    <rect x="0" y="782.3" width="1464" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-3210008105-line-33">
+    <rect x="0" y="806.7" width="1464" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-3210008105-line-34">
+    <rect x="0" y="831.1" width="1464" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-3210008105-line-35">
+    <rect x="0" y="855.5" width="1464" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-3210008105-line-36">
+    <rect x="0" y="879.9" width="1464" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-3210008105-line-37">
+    <rect x="0" y="904.3" width="1464" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-3210008105-line-38">
+    <rect x="0" y="928.7" width="1464" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-3210008105-line-39">
+    <rect x="0" y="953.1" width="1464" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-3210008105-line-40">
+    <rect x="0" y="977.5" width="1464" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-3210008105-line-41">
+    <rect x="0" y="1001.9" width="1464" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-3210008105-line-42">
+    <rect x="0" y="1026.3" width="1464" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-3210008105-line-43">
+    <rect x="0" y="1050.7" width="1464" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-3210008105-line-44">
+    <rect x="0" y="1075.1" width="1464" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-3210008105-line-45">
+    <rect x="0" y="1099.5" width="1464" height="24.65"/>
+            </clipPath>
+    </defs>
+
+    <rect fill="#292929" stroke="rgba(255,255,255,0.35)" stroke-width="1" x="1" y="1" width="1480" height="1194.8" rx="8"/><text class="terminal-3210008105-title" fill="#c5c8c6" text-anchor="middle" x="740" y="27">docker&#160;compose&#160;ps</text>
+            <g transform="translate(26,22)">
+            <circle cx="0" cy="0" r="7" fill="#ff5f57"/>
+            <circle cx="22" cy="0" r="7" fill="#febc2e"/>
+            <circle cx="44" cy="0" r="7" fill="#28c840"/>
+            </g>
+        
+    <g transform="translate(9, 41)" clip-path="url(#terminal-3210008105-clip-terminal)">
+    
+    <g class="terminal-3210008105-matrix">
+    <text class="terminal-3210008105-r1" x="0" y="20" textLength="1464" clip-path="url(#terminal-3210008105-line-0)">NAME&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;IMAGE&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;COMMAND&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;SERVICE&#160;&#160;&#160;&#160;&#160;CREATED&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;STATUS&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-3210008105-r1" x="1464" y="20" textLength="12.2" clip-path="url(#terminal-3210008105-line-0)">
+</text><text class="terminal-3210008105-r1" x="0" y="44.4" textLength="61" clip-path="url(#terminal-3210008105-line-1)">PORTS</text><text class="terminal-3210008105-r1" x="1464" y="44.4" textLength="12.2" clip-path="url(#terminal-3210008105-line-1)">
+</text><text class="terminal-3210008105-r1" x="0" y="68.8" textLength="1427.4" clip-path="url(#terminal-3210008105-line-2)">gendock-emr-1&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;hapiproject/hapi:v7.4.0&#160;&#160;&#160;&quot;java&#160;--class-path&#160;/…&quot;&#160;&#160;&#160;emr&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;About&#160;a&#160;minute&#160;ago&#160;&#160;&#160;Up&#160;About&#160;a&#160;</text><text class="terminal-3210008105-r1" x="1464" y="68.8" textLength="12.2" clip-path="url(#terminal-3210008105-line-2)">
+</text><text class="terminal-3210008105-r1" x="0" y="93.2" textLength="500.2" clip-path="url(#terminal-3210008105-line-3)">minute&#160;(healthy)&#160;&#160;&#160;0.0.0.0:8080-&gt;8080/tcp</text><text class="terminal-3210008105-r1" x="1464" y="93.2" textLength="12.2" clip-path="url(#terminal-3210008105-line-3)">
+</text><text class="terminal-3210008105-r1" x="0" y="117.6" textLength="1427.4" clip-path="url(#terminal-3210008105-line-4)">gendock-gendock-1&#160;&#160;&#160;&#160;&#160;gendock-gendock&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&quot;/usr/local/bin/_ent…&quot;&#160;&#160;&#160;gendock&#160;&#160;&#160;&#160;&#160;About&#160;a&#160;minute&#160;ago&#160;&#160;&#160;Up&#160;About&#160;a&#160;</text><text class="terminal-3210008105-r1" x="1464" y="117.6" textLength="12.2" clip-path="url(#terminal-3210008105-line-4)">
+</text><text class="terminal-3210008105-r1" x="0" y="142" textLength="231.8" clip-path="url(#terminal-3210008105-line-5)">minute&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-3210008105-r1" x="1464" y="142" textLength="12.2" clip-path="url(#terminal-3210008105-line-5)">
+</text><text class="terminal-3210008105-r1" x="0" y="166.4" textLength="1427.4" clip-path="url(#terminal-3210008105-line-6)">gendock-mosquitto-1&#160;&#160;&#160;eclipse-mosquitto:2&#160;&#160;&#160;&#160;&#160;&#160;&#160;&quot;/docker-entrypoint.…&quot;&#160;&#160;&#160;mosquitto&#160;&#160;&#160;About&#160;a&#160;minute&#160;ago&#160;&#160;&#160;Up&#160;About&#160;a&#160;</text><text class="terminal-3210008105-r1" x="1464" y="166.4" textLength="12.2" clip-path="url(#terminal-3210008105-line-6)">
+</text><text class="terminal-3210008105-r1" x="0" y="190.8" textLength="500.2" clip-path="url(#terminal-3210008105-line-7)">minute&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;0.0.0.0:1883-&gt;1883/tcp</text><text class="terminal-3210008105-r1" x="1464" y="190.8" textLength="12.2" clip-path="url(#terminal-3210008105-line-7)">
+</text><text class="terminal-3210008105-r1" x="0" y="215.2" textLength="1439.6" clip-path="url(#terminal-3210008105-line-8)">emr-1&#160;&#160;|&#160;2026-11-13T00:00:07.217Z&#160;&#160;INFO&#160;1&#160;---&#160;[&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;main]&#160;c.u.f.j.sched.BaseSchedulerServiceImpl&#160;&#160;&#160;:&#160;Scheduling&#160;</text><text class="terminal-3210008105-r1" x="1464" y="215.2" textLength="12.2" clip-path="url(#terminal-3210008105-line-8)">
+</text><text class="terminal-3210008105-r1" x="0" y="239.6" textLength="1366.4" clip-path="url(#terminal-3210008105-line-9)">clustered&#160;job&#160;ca.uhn.fhir.batch2.maintenance.JobMaintenanceServiceImpl$JobMaintenanceScheduledJob&#160;with&#160;interval&#160;</text><text class="terminal-3210008105-r1" x="1464" y="239.6" textLength="12.2" clip-path="url(#terminal-3210008105-line-9)">
+</text><text class="terminal-3210008105-r1" x="0" y="264" textLength="146.4" clip-path="url(#terminal-3210008105-line-10)">00:01:00.000</text><text class="terminal-3210008105-r1" x="1464" y="264" textLength="12.2" clip-path="url(#terminal-3210008105-line-10)">
+</text><text class="terminal-3210008105-r1" x="0" y="288.4" textLength="1464" clip-path="url(#terminal-3210008105-line-11)">emr-1&#160;&#160;|&#160;2026-11-13T00:00:07.218Z&#160;&#160;INFO&#160;1&#160;---&#160;[&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;main]&#160;c.u.f.j.sched.BaseSchedulerServiceImpl&#160;&#160;&#160;:&#160;Starting&#160;task</text><text class="terminal-3210008105-r1" x="1464" y="288.4" textLength="12.2" clip-path="url(#terminal-3210008105-line-11)">
+</text><text class="terminal-3210008105-r1" x="0" y="312.8" textLength="414.8" clip-path="url(#terminal-3210008105-line-12)">schedulers&#160;for&#160;context&#160;application</text><text class="terminal-3210008105-r1" x="1464" y="312.8" textLength="12.2" clip-path="url(#terminal-3210008105-line-12)">
+</text><text class="terminal-3210008105-r1" x="0" y="337.2" textLength="1415.2" clip-path="url(#terminal-3210008105-line-13)">emr-1&#160;&#160;|&#160;2026-11-13T00:00:07.218Z&#160;&#160;INFO&#160;1&#160;---&#160;[&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;main]&#160;c.uhn.fhir.jpa.sched.BaseHapiScheduler&#160;&#160;&#160;:&#160;Starting&#160;</text><text class="terminal-3210008105-r1" x="1464" y="337.2" textLength="12.2" clip-path="url(#terminal-3210008105-line-13)">
+</text><text class="terminal-3210008105-r1" x="0" y="361.6" textLength="475.8" clip-path="url(#terminal-3210008105-line-14)">scheduler&#160;hapi-fhir-jpa-scheduler-local</text><text class="terminal-3210008105-r1" x="1464" y="361.6" textLength="12.2" clip-path="url(#terminal-3210008105-line-14)">
+</text><text class="terminal-3210008105-r1" x="0" y="386" textLength="1427.4" clip-path="url(#terminal-3210008105-line-15)">emr-1&#160;&#160;|&#160;2026-11-13T00:00:07.218Z&#160;&#160;INFO&#160;1&#160;---&#160;[&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;main]&#160;org.quartz.core.QuartzScheduler&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;:&#160;Scheduler&#160;</text><text class="terminal-3210008105-r1" x="1464" y="386" textLength="12.2" clip-path="url(#terminal-3210008105-line-15)">
+</text><text class="terminal-3210008105-r1" x="0" y="410.4" textLength="585.6" clip-path="url(#terminal-3210008105-line-16)">hapi-fhir-jpa-scheduler_$_NON_CLUSTERED&#160;started.</text><text class="terminal-3210008105-r1" x="1464" y="410.4" textLength="12.2" clip-path="url(#terminal-3210008105-line-16)">
+</text><text class="terminal-3210008105-r1" x="0" y="434.8" textLength="1415.2" clip-path="url(#terminal-3210008105-line-17)">emr-1&#160;&#160;|&#160;2026-11-13T00:00:07.218Z&#160;&#160;INFO&#160;1&#160;---&#160;[&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;main]&#160;c.uhn.fhir.jpa.sched.BaseHapiScheduler&#160;&#160;&#160;:&#160;Starting&#160;</text><text class="terminal-3210008105-r1" x="1464" y="434.8" textLength="12.2" clip-path="url(#terminal-3210008105-line-17)">
+</text><text class="terminal-3210008105-r1" x="0" y="459.2" textLength="524.6" clip-path="url(#terminal-3210008105-line-18)">scheduler&#160;hapi-fhir-jpa-scheduler-clustered</text><text class="terminal-3210008105-r1" x="1464" y="459.2" textLength="12.2" clip-path="url(#terminal-3210008105-line-18)">
+</text><text class="terminal-3210008105-r1" x="0" y="483.6" textLength="1427.4" clip-path="url(#terminal-3210008105-line-19)">emr-1&#160;&#160;|&#160;2026-11-13T00:00:07.218Z&#160;&#160;INFO&#160;1&#160;---&#160;[&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;main]&#160;org.quartz.core.QuartzScheduler&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;:&#160;Scheduler&#160;</text><text class="terminal-3210008105-r1" x="1464" y="483.6" textLength="12.2" clip-path="url(#terminal-3210008105-line-19)">
+</text><text class="terminal-3210008105-r1" x="0" y="508" textLength="585.6" clip-path="url(#terminal-3210008105-line-20)">hapi-fhir-jpa-scheduler_$_NON_CLUSTERED&#160;started.</text><text class="terminal-3210008105-r1" x="1464" y="508" textLength="12.2" clip-path="url(#terminal-3210008105-line-20)">
+</text><text class="terminal-3210008105-r1" x="0" y="532.4" textLength="1403" clip-path="url(#terminal-3210008105-line-21)">emr-1&#160;&#160;|&#160;2026-11-13T00:00:07.220Z&#160;&#160;INFO&#160;1&#160;---&#160;[&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;main]&#160;ca.uhn.fhir.jpa.starter.Application&#160;&#160;&#160;&#160;&#160;&#160;:&#160;Started&#160;</text><text class="terminal-3210008105-r1" x="1464" y="532.4" textLength="12.2" clip-path="url(#terminal-3210008105-line-21)">
+</text><text class="terminal-3210008105-r1" x="0" y="556.8" textLength="695.4" clip-path="url(#terminal-3210008105-line-22)">Application&#160;in&#160;13.922&#160;seconds&#160;(process&#160;running&#160;for&#160;14.57)</text><text class="terminal-3210008105-r1" x="1464" y="556.8" textLength="12.2" clip-path="url(#terminal-3210008105-line-22)">
+</text><text class="terminal-3210008105-r1" x="0" y="581.2" textLength="1464" clip-path="url(#terminal-3210008105-line-23)">emr-1&#160;&#160;|&#160;2026-11-13T00:00:07.229Z&#160;&#160;INFO&#160;1&#160;---&#160;[ler-clustered-2]&#160;.s.BulkDataExportJobSchedulingHelperImpl&#160;:&#160;Finished&#160;bulk</text><text class="terminal-3210008105-r1" x="1464" y="581.2" textLength="12.2" clip-path="url(#terminal-3210008105-line-23)">
+</text><text class="terminal-3210008105-r1" x="0" y="605.6" textLength="463.6" clip-path="url(#terminal-3210008105-line-24)">export&#160;job&#160;deletion&#160;with&#160;nothing&#160;to&#160;do</text><text class="terminal-3210008105-r1" x="1464" y="605.6" textLength="12.2" clip-path="url(#terminal-3210008105-line-24)">
+</text><text class="terminal-3210008105-r1" x="0" y="630" textLength="1451.8" clip-path="url(#terminal-3210008105-line-25)">emr-1&#160;&#160;|&#160;2026-11-13T00:00:08.238Z&#160;&#160;INFO&#160;1&#160;---&#160;[nio-8080-exec-1]&#160;fhirtest.access&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;:&#160;Path[/fhir]&#160;</text><text class="terminal-3210008105-r1" x="1464" y="630" textLength="12.2" clip-path="url(#terminal-3210008105-line-25)">
+</text><text class="terminal-3210008105-r1" x="0" y="654.4" textLength="1403" clip-path="url(#terminal-3210008105-line-26)">Source[]&#160;Operation[metadata&#160;&#160;]&#160;UA[Java/17.0.12]&#160;Params[]&#160;ResponseEncoding[]&#160;Operation[metadata&#160;&#160;]&#160;UA[Java/17.0.12]&#160;</text><text class="terminal-3210008105-r1" x="1464" y="654.4" textLength="12.2" clip-path="url(#terminal-3210008105-line-26)">
+</text><text class="terminal-3210008105-r1" x="0" y="678.8" textLength="329.4" clip-path="url(#terminal-3210008105-line-27)">Params[]&#160;ResponseEncoding[]</text><text class="terminal-3210008105-r1" x="1464" y="678.8" textLength="12.2" clip-path="url(#terminal-3210008105-line-27)">
+</text><text class="terminal-3210008105-r1" x="0" y="703.2" textLength="1451.8" clip-path="url(#terminal-3210008105-line-28)">emr-1&#160;&#160;|&#160;2026-11-13T00:00:23.304Z&#160;&#160;INFO&#160;1&#160;---&#160;[nio-8080-exec-2]&#160;fhirtest.access&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;:&#160;Path[/fhir]&#160;</text><text class="terminal-3210008105-r1" x="1464" y="703.2" textLength="12.2" clip-path="url(#terminal-3210008105-line-28)">
+</text><text class="terminal-3210008105-r1" x="0" y="727.6" textLength="1403" clip-path="url(#terminal-3210008105-line-29)">Source[]&#160;Operation[metadata&#160;&#160;]&#160;UA[Java/17.0.12]&#160;Params[]&#160;ResponseEncoding[]&#160;Operation[metadata&#160;&#160;]&#160;UA[Java/17.0.12]&#160;</text><text class="terminal-3210008105-r1" x="1464" y="727.6" textLength="12.2" clip-path="url(#terminal-3210008105-line-29)">
+</text><text class="terminal-3210008105-r1" x="0" y="752" textLength="329.4" clip-path="url(#terminal-3210008105-line-30)">Params[]&#160;ResponseEncoding[]</text><text class="terminal-3210008105-r1" x="1464" y="752" textLength="12.2" clip-path="url(#terminal-3210008105-line-30)">
+</text><text class="terminal-3210008105-r1" x="0" y="776.4" textLength="1451.8" clip-path="url(#terminal-3210008105-line-31)">emr-1&#160;&#160;|&#160;2026-11-13T00:00:38.379Z&#160;&#160;INFO&#160;1&#160;---&#160;[nio-8080-exec-3]&#160;fhirtest.access&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;:&#160;Path[/fhir]&#160;</text><text class="terminal-3210008105-r1" x="1464" y="776.4" textLength="12.2" clip-path="url(#terminal-3210008105-line-31)">
+</text><text class="terminal-3210008105-r1" x="0" y="800.8" textLength="1403" clip-path="url(#terminal-3210008105-line-32)">Source[]&#160;Operation[metadata&#160;&#160;]&#160;UA[Java/17.0.12]&#160;Params[]&#160;ResponseEncoding[]&#160;Operation[metadata&#160;&#160;]&#160;UA[Java/17.0.12]&#160;</text><text class="terminal-3210008105-r1" x="1464" y="800.8" textLength="12.2" clip-path="url(#terminal-3210008105-line-32)">
+</text><text class="terminal-3210008105-r1" x="0" y="825.2" textLength="329.4" clip-path="url(#terminal-3210008105-line-33)">Params[]&#160;ResponseEncoding[]</text><text class="terminal-3210008105-r1" x="1464" y="825.2" textLength="12.2" clip-path="url(#terminal-3210008105-line-33)">
+</text><text class="terminal-3210008105-r1" x="0" y="849.6" textLength="1451.8" clip-path="url(#terminal-3210008105-line-34)">emr-1&#160;&#160;|&#160;2026-11-13T00:00:53.458Z&#160;&#160;INFO&#160;1&#160;---&#160;[nio-8080-exec-4]&#160;fhirtest.access&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;:&#160;Path[/fhir]&#160;</text><text class="terminal-3210008105-r1" x="1464" y="849.6" textLength="12.2" clip-path="url(#terminal-3210008105-line-34)">
+</text><text class="terminal-3210008105-r1" x="0" y="874" textLength="1403" clip-path="url(#terminal-3210008105-line-35)">Source[]&#160;Operation[metadata&#160;&#160;]&#160;UA[Java/17.0.12]&#160;Params[]&#160;ResponseEncoding[]&#160;Operation[metadata&#160;&#160;]&#160;UA[Java/17.0.12]&#160;</text><text class="terminal-3210008105-r1" x="1464" y="874" textLength="12.2" clip-path="url(#terminal-3210008105-line-35)">
+</text><text class="terminal-3210008105-r1" x="0" y="898.4" textLength="329.4" clip-path="url(#terminal-3210008105-line-36)">Params[]&#160;ResponseEncoding[]</text><text class="terminal-3210008105-r1" x="1464" y="898.4" textLength="12.2" clip-path="url(#terminal-3210008105-line-36)">
+</text><text class="terminal-3210008105-r1" x="0" y="922.8" textLength="1451.8" clip-path="url(#terminal-3210008105-line-37)">emr-1&#160;&#160;|&#160;2026-11-13T00:01:08.547Z&#160;&#160;INFO&#160;1&#160;---&#160;[nio-8080-exec-5]&#160;fhirtest.access&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;:&#160;Path[/fhir]&#160;</text><text class="terminal-3210008105-r1" x="1464" y="922.8" textLength="12.2" clip-path="url(#terminal-3210008105-line-37)">
+</text><text class="terminal-3210008105-r1" x="0" y="947.2" textLength="1403" clip-path="url(#terminal-3210008105-line-38)">Source[]&#160;Operation[metadata&#160;&#160;]&#160;UA[Java/17.0.12]&#160;Params[]&#160;ResponseEncoding[]&#160;Operation[metadata&#160;&#160;]&#160;UA[Java/17.0.12]&#160;</text><text class="terminal-3210008105-r1" x="1464" y="947.2" textLength="12.2" clip-path="url(#terminal-3210008105-line-38)">
+</text><text class="terminal-3210008105-r1" x="0" y="971.6" textLength="329.4" clip-path="url(#terminal-3210008105-line-39)">Params[]&#160;ResponseEncoding[]</text><text class="terminal-3210008105-r1" x="1464" y="971.6" textLength="12.2" clip-path="url(#terminal-3210008105-line-39)">
+</text><text class="terminal-3210008105-r1" x="0" y="996" textLength="1451.8" clip-path="url(#terminal-3210008105-line-40)">emr-1&#160;&#160;|&#160;2026-11-13T00:01:23.627Z&#160;&#160;INFO&#160;1&#160;---&#160;[nio-8080-exec-6]&#160;fhirtest.access&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;:&#160;Path[/fhir]&#160;</text><text class="terminal-3210008105-r1" x="1464" y="996" textLength="12.2" clip-path="url(#terminal-3210008105-line-40)">
+</text><text class="terminal-3210008105-r1" x="0" y="1020.4" textLength="1403" clip-path="url(#terminal-3210008105-line-41)">Source[]&#160;Operation[metadata&#160;&#160;]&#160;UA[Java/17.0.12]&#160;Params[]&#160;ResponseEncoding[]&#160;Operation[metadata&#160;&#160;]&#160;UA[Java/17.0.12]&#160;</text><text class="terminal-3210008105-r1" x="1464" y="1020.4" textLength="12.2" clip-path="url(#terminal-3210008105-line-41)">
+</text><text class="terminal-3210008105-r1" x="0" y="1044.8" textLength="329.4" clip-path="url(#terminal-3210008105-line-42)">Params[]&#160;ResponseEncoding[]</text><text class="terminal-3210008105-r1" x="1464" y="1044.8" textLength="12.2" clip-path="url(#terminal-3210008105-line-42)">
+</text><text class="terminal-3210008105-r1" x="0" y="1069.2" textLength="1451.8" clip-path="url(#terminal-3210008105-line-43)">emr-1&#160;&#160;|&#160;2026-11-13T00:01:38.718Z&#160;&#160;INFO&#160;1&#160;---&#160;[nio-8080-exec-7]&#160;fhirtest.access&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;:&#160;Path[/fhir]&#160;</text><text class="terminal-3210008105-r1" x="1464" y="1069.2" textLength="12.2" clip-path="url(#terminal-3210008105-line-43)">
+</text><text class="terminal-3210008105-r1" x="0" y="1093.6" textLength="1403" clip-path="url(#terminal-3210008105-line-44)">Source[]&#160;Operation[metadata&#160;&#160;]&#160;UA[Java/17.0.12]&#160;Params[]&#160;ResponseEncoding[]&#160;Operation[metadata&#160;&#160;]&#160;UA[Java/17.0.12]&#160;</text><text class="terminal-3210008105-r1" x="1464" y="1093.6" textLength="12.2" clip-path="url(#terminal-3210008105-line-44)">
+</text><text class="terminal-3210008105-r1" x="0" y="1118" textLength="329.4" clip-path="url(#terminal-3210008105-line-45)">Params[]&#160;ResponseEncoding[]</text><text class="terminal-3210008105-r1" x="1464" y="1118" textLength="12.2" clip-path="url(#terminal-3210008105-line-45)">
+</text><text class="terminal-3210008105-r1" x="1464" y="1142.4" textLength="12.2" clip-path="url(#terminal-3210008105-line-46)">
+</text>
+    </g>
+    </g>
+</svg>
