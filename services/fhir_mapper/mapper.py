@@ -70,7 +70,7 @@ def upload(observations):
     for observation in observations:
         response = requests.post(
             f"{config.FHIR_BASE_URL}/Observation",
-            data=observation.model_dump_json(),
+            data=observation.json(),
             headers={"Content-Type": "application/fhir+json"},
             timeout=30,
         )

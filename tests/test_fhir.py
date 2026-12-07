@@ -40,4 +40,4 @@ def test_a_disclaimer_is_always_attached(observation):
 
 
 def test_serialises_to_json(observation):
-    assert "kcal/mol" in observation.model_dump_json()
+    assert "kcal/mol" in observation.json()
