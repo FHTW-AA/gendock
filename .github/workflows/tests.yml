@@ -1,0 +1,74 @@
+name: tests
+
+# Runs on every push and every pull request, so a broken test shows up in
+# the pull request instead of on somebody's laptop a week later.
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+
+jobs:
+
+  tests:
+    name: test suite
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install the test dependencies
+        run: pip install -r requirements-test.txt
+
+      # The tests that need a FHIR server skip themselves when none
+      # answers, so this job stays offline and finishes in seconds. The
+      # job below is the one that runs them for real.
+      - name: Run the suite
+        run: pytest -q -rs
+
+  integration:
+    name: against a real FHIR server
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install the test dependencies
+        run: pip install -r requirements-test.txt
+
+      - name: Start the EMR
+        run: |
+          docker run -d --name emr -p 8080:8080 \
+            -e hapi.fhir.fhir_version=R4 \
+            -e hapi.fhir.allow_external_references=true \
+            hapiproject/hapi:v7.4.0
+
+      # HAPI boots a Spring application, which takes a minute or two. If it
+      # never answers this step fails the job, so the tests below can never
+      # pass by quietly skipping themselves.
+      - name: Wait for the EMR to answer
+        run: |
+          for attempt in $(seq 1 60); do
+            if curl -sf http://localhost:8080/fhir/metadata > /dev/null; then
+              echo "the EMR answered after ${attempt} attempts"
+              exit 0
+            fi
+            sleep 5
+          done
+          echo "the EMR never answered"
+          docker logs emr
+          exit 1
+
+      - name: Run the integration tests
+        run: pytest tests/test_fhir_integration.py -v
+
+      - name: Show the EMR log if something failed
+        if: failure()
+        run: docker logs emr
