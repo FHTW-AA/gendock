@@ -1,0 +1,14 @@
+# Everything the test suite needs, and nothing it does not.
+#
+# requirements.txt also pins rdkit and vina. The pipeline needs them at
+# runtime, no test imports them, and vina has no pip wheel on most
+# platforms: see the Dockerfile, which takes it from conda-forge instead.
+# Installing the full list just to run the tests therefore fails on a plain
+# Windows or CI machine, which is why this shorter list exists.
+#
+# Keep the versions here in step with requirements.txt by hand.
+pydantic==2.9.2
+PyYAML==6.0.2
+requests==2.32.3
+fhir.resources==7.1.0
+pytest==8.3.3
