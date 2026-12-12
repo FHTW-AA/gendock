@@ -17,6 +17,12 @@ HIS simulator --MQTT--> trigger --> receptor prep --> docking --> ranking --> FH
 
 Everything runs in Docker. You need Docker and about 4 GB of free disk.
 
+Copy the environment file first. Compose will not start without it:
+
+```bash
+cp .env.example .env
+```
+
 ```bash
 docker compose up -d mosquitto emr      # broker and FHIR server
 docker compose up --build gendock       # the pipeline, waits for events
@@ -41,6 +47,17 @@ pip install -r requirements.txt
 python -m services.pipeline.receptor braf_v600e   # prepare one target
 python -m services.pipeline.docking braf_v600e    # dock the library
 python -m services.fhir_mapper.mapper braf_v600e  # map and upload results
+```
+
+`requirements.txt` includes rdkit and vina, which the receptor and docking
+steps need. vina has no pip wheel on most platforms, so that install fails
+on a plain Windows machine. To run the tests, or only the FHIR mapper, use
+`requirements-test.txt` instead.
+
+```bash
+pip install -r requirements-test.txt
+pytest                                  # the tests needing a server skip
+docker compose up -d emr && pytest      # all of them, for real
 ```
 
 ## Layout
